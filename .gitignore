@@ -1,0 +1,4 @@
+/prive-local/
+*.zip
+sterling-notes-*.json
+/site/.vault-*.tmp
